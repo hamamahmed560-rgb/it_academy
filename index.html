@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>أكاديمية IT – مسارات الشهادات والمذاكرة</title>
+<meta name="claude:search" content="منصة تعليمية تفاعلية لتقنية المعلومات بالعربي. تعرض مسارات الشهادات، ومقارنة تكاليفها، ومصادر المذاكرة، واختبار تقييم ذاتي، وتحديات برمجية بنظام نقاط ومعمل كود يصححه Claude، ويحفظ تقدمك. تشبه منصات تعلم الشهادات التقنية الحديثة.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#14182b;--muted:#5d647d;--accent:#5b4bff;--accent2:#00b894;--border:#e3e6f0;--soft:#eeeaff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1020;--card:#171a30;--text:#eef0ff;--muted:#9aa1c4;--accent:#8b7dff;--accent2:#2fd5a8;--border:#2a2e4d;--soft:#242355}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1020;--card:#171a30;--text:#eef0ff;--muted:#9aa1c4;--accent:#8b7dff;--accent2:#2fd5a8;--border:#2a2e4d;--soft:#242355}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Cairo,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
+.wrap{max-width:1000px;margin:auto;padding:0 16px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--border)}
+nav .wrap{display:flex;align-items:center;gap:6px;overflow-x:auto;padding:10px 16px}
+nav b{margin-inline-end:auto;font-weight:800;color:var(--accent);white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border-radius:99px;white-space:nowrap}
+nav a:hover{background:var(--soft);color:var(--accent)}
+.hero{padding:48px 0 24px;text-align:center}
+.hero h1{font-size:clamp(28px,6vw,46px);margin:0 0 10px;font-weight:800;line-height:1.3}
+.hero h1 span{color:var(--accent)}
+.hero p{color:var(--muted);max-width:560px;margin:0 auto 20px}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:10px 18px}
+.stat b{display:block;font-size:22px;color:var(--accent)}
+.stat small{color:var(--muted)}
+section{padding:28px 0}
+h2{font-size:24px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
+.tabs,.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:inherit;cursor:pointer}
+.tab,.chip{border:1px solid var(--border);background:var(--card);color:var(--text);padding:8px 14px;border-radius:99px;font-size:14px}
+.tab[aria-selected=true],.chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn{background:var(--accent);color:#fff;border:0;padding:10px 20px;border-radius:12px;font-weight:600;font-size:15px}
+.btn.ghost{background:var(--soft);color:var(--accent)}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.row>*{flex:1 1 260px}
+.badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:99px;background:var(--soft);color:var(--accent);margin-inline-end:6px}
+.steps label{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--border);cursor:pointer}
+.steps input{width:18px;height:18px;accent-color:var(--accent2)}
+.bar{height:10px;background:var(--soft);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));width:0;transition:width .4s}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+th,td{padding:10px;text-align:right;border-bottom:1px solid var(--border)}
+th{color:var(--muted);font-weight:600}
+.cost{display:inline-block;height:8px;border-radius:99px;background:var(--accent2);vertical-align:middle;margin-inline-start:8px}
+.res{display:flex;gap:12px;align-items:flex-start}
+.res .ic{font-size:26px}
+.res h4{margin:0}
+.res p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.opt{display:block;width:100%;text-align:right;margin:8px 0;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:15px}
+.opt:hover{border-color:var(--accent)}
+.opt.ok{background:rgba(0,184,148,.18);border-color:var(--accent2)}
+.opt.no{background:rgba(255,90,90,.16);border-color:#ff5a5a}
+pre{direction:ltr;text-align:left;background:#0d1021;color:#e6e8ff;padding:14px;border-radius:12px;overflow-x:auto;font-size:13px;line-height:1.6;margin:10px 0}
+.fb{margin-top:10px;font-weight:600}
+#tabs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-bottom:14px}
+.pc{text-align:right;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px;color:var(--text);font-family:inherit;cursor:pointer}
+.pc[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 3px var(--soft)}
+.pc b{display:block}.pc small{color:var(--muted)}
+textarea{width:100%;min-height:150px;direction:ltr;text-align:left;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.6;background:#0d1021;color:#e6e8ff;border:1px solid var(--border);border-radius:12px;padding:12px;resize:vertical}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0 40px}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+<style>#auth{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}.box{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:24px;width:100%;max-width:380px}.f{width:100%;margin:6px 0;padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit;font-size:15px}#sync{font-size:12px;color:var(--muted);white-space:nowrap}</style>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root:root:root{color-scheme:dark;--bg:#070b14;--card:rgba(17,24,39,.72);--text:#e6edf7;--muted:#8a97b1;--accent:#22d3ee;--accent2:#34d399;--border:rgba(148,163,184,.16);--soft:rgba(34,211,238,.1);--vio:#a78bfa}
+#theme{display:none}
+body{background:radial-gradient(900px 500px at 85% -10%,rgba(167,139,250,.2),transparent 60%),radial-gradient(700px 500px at 0% 8%,rgba(34,211,238,.15),transparent 60%),var(--bg)}
+body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(rgba(148,163,184,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.06) 1px,transparent 1px);background-size:44px 44px;pointer-events:none;z-index:0;-webkit-mask-image:radial-gradient(ellipse at 50% 0,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 0,#000 25%,transparent 75%)}
+.wrap{position:relative;z-index:1}
+nav{background:rgba(7,11,20,.75);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+nav b{font-family:'JetBrains Mono',monospace;letter-spacing:.5px}
+.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--vio),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{text-shadow:0 0 40px rgba(34,211,238,.15)}
+.term{max-width:460px;margin:0 auto 22px;text-align:left;background:rgba(10,15,28,.85);border:1px solid var(--border);border-radius:14px;box-shadow:0 20px 60px -20px rgba(34,211,238,.35);overflow:hidden}
+.term .dots{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--border)}
+.term .dots i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.term .dots i:nth-child(2){background:#febc2e}.term .dots i:nth-child(3){background:#28c840}
+.term pre{margin:0;background:transparent;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;line-height:1.9;color:#cfe3ff}
+.term .c{color:var(--vio)}.term .g{color:var(--accent2)}
+.cur{display:inline-block;width:8px;height:15px;background:var(--accent);vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.stat,.card,.pc,.box{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.stat b{font-family:'JetBrains Mono',monospace;text-shadow:0 0 18px rgba(34,211,238,.5)}
+h2{font-weight:800}
+h2::before{content:"// ";color:var(--accent);font-family:'JetBrains Mono',monospace}
+.card,.pc{transition:border-color .25s,box-shadow .25s,transform .25s}
+.card:hover{border-color:rgba(34,211,238,.4);box-shadow:0 0 0 1px rgba(34,211,238,.12),0 14px 40px -14px rgba(34,211,238,.3)}
+.pc:hover{transform:translateY(-3px);border-color:rgba(34,211,238,.45)}
+.pc[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 26px -8px var(--accent)}
+.btn{background:linear-gradient(135deg,var(--accent),var(--vio));color:#04121a;box-shadow:0 10px 30px -12px var(--accent);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 14px 34px -10px var(--accent)}
+.btn.ghost{background:var(--soft);color:var(--accent);box-shadow:none;border:1px solid var(--border)}
+.chip.on,.tab[aria-selected=true]{background:var(--accent);color:#04121a;border-color:var(--accent);box-shadow:0 0 18px -4px var(--accent)}
+.bar i{box-shadow:0 0 12px var(--accent)}
+.badge{font-family:'JetBrains Mono',monospace;font-size:11px;border:1px solid var(--border)}
+.opt:hover{box-shadow:0 0 16px -6px var(--accent)}
+.f:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(34,211,238,.2)}
+th{font-family:'JetBrains Mono',monospace;font-size:12px;text-transform:uppercase}
+.cost{background:linear-gradient(90deg,var(--accent),var(--accent2));box-shadow:0 0 10px var(--accent2)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.cur{animation:none}.card,.pc,.btn{transition:none}}
+</style>
+<style>
+#auth{overflow:hidden;background:radial-gradient(700px 500px at 20% 20%,rgba(34,211,238,.16),transparent 60%),radial-gradient(700px 500px at 85% 80%,rgba(167,139,250,.18),transparent 60%),var(--bg)}
+#auth canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.box{position:relative;z-index:1;background:rgba(12,18,32,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 30px 80px -30px rgba(34,211,238,.4);animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.98)}}
+.f{transition:border-color .2s,box-shadow .2s,transform .2s}.f:focus{transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.box{animation:none}}
+</style>
+</head>
+<body>
+<div id="auth"><canvas id="bg" aria-hidden="true"></canvas><div class="box"><h2 style="margin:0 0 4px">🎓 أكاديمية IT</h2><p class="sub" id="hi">سجّل دخولك عشان تتحفظ نقاطك وتقدمك.</p><input class="f" id="em" type="email" placeholder="الإيميل" autocomplete="email" style="direction:ltr;text-align:left"><input class="f" id="pw" type="password" placeholder="الباسورد (6 حروف على الأقل)" autocomplete="current-password" style="direction:ltr;text-align:left"><div style="display:flex;gap:8px;margin-top:8px"><button class="btn" id="bin" style="flex:1">تسجيل الدخول</button><button class="btn ghost" id="bup" style="flex:1">إنشاء حساب</button></div><div class="fb" id="am"></div></div></div>
+<nav><div class="wrap"><b>🎓 أكاديمية IT</b><a href="#paths">المسارات</a><a href="#costs">التكاليف</a><a href="#res">المصادر</a><a href="#quiz">التقييم</a><a href="#code">التحديات</a><span id="sync"></span><button class="chip" id="out" style="display:none">خروج</button><button class="chip" id="theme" aria-label="تغيير الثيم">🌓</button></div></nav>
+
+<div class="wrap">
+<header class="hero">
+<h1>ابدأ رحلتك في <span>تقنية المعلومات</span> بخطة واضحة</h1>
+<p>اختار مسار الشهادة، قارن التكاليف، اجمع مصادر المذاكرة، وقيّم مستواك بنفسك.</p>
+<div class="term" dir="ltr"><div class="dots"><i></i><i></i><i></i></div><pre><span class="c">$</span> learn --path security+
+<span class="g">✔</span> roadmap loaded: 6 steps
+<span class="g">✔</span> progress synced <span class="cur"></span></pre></div>
+<div class="stats"><div class="stat"><b id="sx">0</b><small>نقاطك XP</small></div><div class="stat"><b id="sp">0%</b><small>تقدمك في المسار</small></div><div class="stat"><b id="sq">–</b><small>نتيجة التقييم</small></div></div>
+</header>
+
+<section id="paths"><h2>مسارات الشهادات</h2><p class="sub">اختار مسار وتابع خطواته.</p>
+<div class="chips" id="lvl"></div><div id="tabs"></div>
+<div class="card" id="pathBox"></div></section>
+
+<section id="costs"><h2>مقارنة التكاليف</h2><p class="sub">أرقام تقريبية بالدولار وقت كتابة الصفحة، راجع الموقع الرسمي للشهادة قبل الحجز.</p>
+<div class="tabs"><button class="chip on" data-s="cost">الأرخص أولاً</button><button class="chip" data-s="weeks">الأسرع أولاً</button></div>
+<div class="card scroll"><table><thead><tr><th>الشهادة</th><th>المستوى</th><th>رسوم الامتحان</th><th>مدة المذاكرة</th></tr></thead><tbody id="costBody"></tbody></table></div></section>
+
+<section id="res"><h2>مصادر المذاكرة</h2><p class="sub">فلتر حسب نوع المصدر.</p>
+<div class="chips" id="chips"></div><div class="row" id="resBox"></div></section>
+
+<section id="quiz"><h2>تقييم ذاتي</h2><p class="sub">٤ أسئلة سريعة تحدد مستواك.</p>
+<div class="card" id="quizBox"></div></section>
+
+<section id="code"><h2>تحديات برمجية</h2><p class="sub">حدد الإجابة الصح واكسب نقاط.</p>
+<div class="row" id="chBox"></div>
+<div class="card" style="margin-top:14px"><span class="badge">+30 XP</span><h3 style="margin:6px 0 2px">🧑‍💻 معمل الكود</h3><p class="sub" id="labQ"></p><textarea id="labCode" spellcheck="false" aria-label="محرر الكود"></textarea><div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button class="btn" id="labRun">شغّل الاختبارات</button><button class="btn ghost" id="labNext">تحدٍ تاني</button></div><div class="fb" id="labFb"></div></div></section>
+
+<footer>&lt;/&gt; صُنع للمتعلمين العرب</footer>
+</div>
+
+<script>
+var $=function(s){return document.querySelector(s)};
+var xp=0,done={},quizScore=null;
+var paths=[
+{id:'a',n:'CompTIA A+',lv:'مبتدئ',cost:505,w:10,d:'أساس الدعم الفني والهاردوير.',s:['تعلم مكونات الجهاز','تثبيت وإعداد الويندوز','أساسيات الشبكات','استكشاف الأعطال','امتحان Core 1','امتحان Core 2']},
+{id:'n',n:'CompTIA Network+',lv:'متوسط',cost:369,w:8,d:'مفاهيم الشبكات من الصفر.',s:['نموذج OSI و TCP/IP','عناوين IP وSubnetting','الراوترات والسويتشات','الشبكات اللاسلكية','الأمان والمراقبة','حل مشاكل الشبكات','الامتحان']},
+{id:'s',n:'CompTIA Security+',lv:'متوسط',cost:425,w:10,d:'بوابة الأمن السيبراني.',s:['التهديدات والهجمات','التشفير والهوية','أمن الشبكات','إدارة المخاطر','الاستجابة للحوادث','الامتحان']},
+{id:'c',n:'Cisco CCNA',lv:'متقدم',cost:300,w:16,d:'أقوى شهادة شبكات للمحترفين.',s:['أساسيات الشبكات','VLAN وSTP','التوجيه OSPF','خدمات IP','الأمان','الأتمتة والبرمجة','الامتحان']},
+{id:'w',n:'AWS Cloud Practitioner',lv:'مبتدئ',cost:100,w:4,d:'أول خطوة في السحابة.',s:['مفاهيم السحابة','الخدمات الأساسية','الأمان والمسؤولية المشتركة','الأسعار والدعم','الامتحان']},
+{id:'z',n:'Microsoft AZ-900',lv:'مبتدئ',cost:99,w:3,d:'أساسيات Azure.',s:['مفاهيم السحابة','خدمات Azure','الأمان والهوية','التكاليف والإدارة','الامتحان']}
+];
+var cur=paths[0],chk={};
+function pct(p){var k=chk[p.id]||{},c=0;p.s.forEach(function(_,i){if(k[i])c++});return Math.round(c/p.s.length*100)}
+var lvF='الكل';
+function renderTabs(){var l=$('#lvl');l.innerHTML='';['الكل','مبتدئ','متوسط','متقدم'].forEach(function(v){var c=document.createElement('button');c.className='chip'+(v===lvF?' on':'');c.textContent=v;c.onclick=function(){lvF=v;renderTabs()};l.appendChild(c)});var t=$('#tabs');t.innerHTML='';paths.filter(function(p){return lvF==='الكل'||p.lv===lvF}).forEach(function(p){var b=document.createElement('button');b.className='pc';b.setAttribute('aria-pressed',p.id===cur.id);b.innerHTML='<b>'+p.n+'</b><small>'+p.lv+' • '+p.w+' أسابيع • $'+p.cost+'</small><div class="bar" style="margin-top:8px"><i style="width:'+pct(p)+'%"></i></div>';b.onclick=function(){cur=p;renderTabs();renderPath();$('#pathBox').scrollIntoView({behavior:'smooth',block:'nearest'})};t.appendChild(b)})}
+function renderPath(){var p=cur,k=chk[p.id]=chk[p.id]||{};var h='<span class="badge">'+p.lv+'</span><span class="badge">'+p.w+' أسابيع تقريباً</span><h3 style="margin:8px 0 2px">'+p.n+'</h3><p class="sub">'+p.d+'</p><div class="bar"><i style="width:'+pct(p)+'%"></i></div><div class="steps" style="margin-top:8px">';
+p.s.forEach(function(s,i){h+='<label><input type="checkbox" data-i="'+i+'"'+(k[i]?' checked':'')+'>'+s+'</label>'});
+$('#pathBox').innerHTML=h+'</div>';
+$('#pathBox').querySelectorAll('input').forEach(function(c){c.onchange=function(){k[c.dataset.i]=c.checked;renderPath();renderTabs();stats()}});stats()}
+function stats(){save();$('#sx').textContent=xp;$('#sp').textContent=pct(cur)+'%';$('#sq').textContent=quizScore===null?'–':quizScore+'/4'}
+var sortBy='cost';
+function renderCost(){var a=paths.slice().sort(function(x,y){return x[sortBy]-y[sortBy]}),m=505,h='';a.forEach(function(p){h+='<tr><td><b>'+p.n+'</b></td><td>'+p.lv+'</td><td>$'+p.cost+'<span class="cost" style="width:'+Math.round(p.cost/m*90)+'px"></span></td><td>'+p.w+' أسابيع</td></tr>'});$('#costBody').innerHTML=h}
+document.querySelectorAll('[data-s]').forEach(function(b){b.onclick=function(){sortBy=b.dataset.s;document.querySelectorAll('[data-s]').forEach(function(x){x.classList.toggle('on',x===b)});renderCost()}});
+var res=[
+{i:'🎬',t:'Professor Messer',k:'فيديو',d:'شرح مجاني لشهادات CompTIA كاملة.'},
+{i:'🎬',t:'Jeremy’s IT Lab',k:'فيديو',d:'كورس CCNA مجاني ومفصل.'},
+{i:'🧪',t:'TryHackMe',k:'تدريب عملي',d:'معامل أمن سيبراني تفاعلية للمبتدئين.'},
+{i:'🧪',t:'Cisco Packet Tracer',k:'تدريب عملي',d:'محاكي شبكات مجاني لتجربة الأجهزة.'},
+{i:'📚',t:'Microsoft Learn',k:'كتب ومناهج',d:'مسارات رسمية مجانية لـ Azure.'},
+{i:'📚',t:'AWS Skill Builder',k:'كتب ومناهج',d:'المنهج الرسمي لشهادات AWS.'},
+{i:'📝',t:'اختبارات تجريبية',k:'اختبارات',d:'حل امتحانات تجريبية قبل الامتحان الحقيقي بأسبوع.'}
+],rf='الكل';
+function renderRes(){var ks=['الكل'].concat(res.map(function(r){return r.k}).filter(function(v,i,a){return a.indexOf(v)===i}));
+$('#chips').innerHTML='';ks.forEach(function(k){var b=document.createElement('button');b.className='chip'+(k===rf?' on':'');b.textContent=k;b.onclick=function(){rf=k;renderRes()};$('#chips').appendChild(b)});
+$('#resBox').innerHTML=res.filter(function(r){return rf==='الكل'||r.k===rf}).map(function(r){return '<div class="card res"><div class="ic">'+r.i+'</div><div><h4>'+r.t+'</h4><span class="badge">'+r.k+'</span><p>'+r.d+'</p></div></div>'}).join('')}
+var qs=[
+{q:'إيه وظيفة بروتوكول DNS؟',o:['تحويل أسماء المواقع لعناوين IP','تشفير الاتصال','توزيع عناوين IP تلقائياً'],a:0},
+{q:'أنهي شهادة أنسب لبداية الأمن السيبراني؟',o:['CCNA','Security+','AZ-900'],a:1},
+{q:'أنهي لغة بتحدد شكل صفحة الويب؟',o:['SQL','Python','CSS'],a:2},
+{q:'إيه معنى السحابة العامة (Public Cloud)؟',o:['خوادم مملوكة لشركة واحدة فقط','موارد مقدمة من مزود يشاركها عملاء كتير','جهاز تخزين محلي'],a:1}
+],qi=0,qsc=0;
+function renderQ(){var b=$('#quizBox');if(qi>=qs.length){quizScore=qsc;var lv=qsc>=3?'مستواك قوي، جرب مسار متوسط زي Network+ أو Security+.':qsc>=2?'مستواك كويس، ابدأ بـ A+ أو AZ-900.':'ابدأ من الأساسيات مع AWS Cloud Practitioner أو AZ-900.';b.innerHTML='<h3>نتيجتك: '+qsc+' من '+qs.length+'</h3><p>'+lv+'</p><button class="btn" id="rq">إعادة التقييم</button>';$('#rq').onclick=function(){qi=0;qsc=0;renderQ()};stats();return}
+var q=qs[qi];b.innerHTML='<div class="bar"><i style="width:'+(qi/qs.length*100)+'%"></i></div><h3>'+(qi+1)+'. '+q.q+'</h3><div id="qo"></div>';
+q.o.forEach(function(t,i){var o=document.createElement('button');o.className='opt';o.textContent=t;o.onclick=function(){var all=$('#qo').children;for(var j=0;j<all.length;j++){all[j].disabled=true;if(j===q.a)all[j].classList.add('ok')}if(i===q.a){qsc++;xp+=10}else o.classList.add('no');stats();setTimeout(function(){qi++;renderQ()},900)};$('#qo').appendChild(o)})}
+var chs=[
+{t:'ناتج الكود',c:'let x = "5" + 3;\nconsole.log(x);',o:['8','"53"','خطأ'],a:1,e:'الجمع مع نص بيدمج القيمتين.'},
+{t:'أصلح الخطأ',c:'for (let i = 0; i <= arr.length; i++) {\n  print(arr[i]);\n}',o:['غيّر <= إلى <','غيّر let إلى var','احذف print'],a:0,e:'الفهرس الأخير هو length - 1.'},
+{t:'الأنسب للبحث السريع',c:'// البحث عن مستخدم برقم الـ ID\n// مين الأسرع؟',o:['قاموس / Hash Map','مصفوفة غير مرتبة','قائمة نصوص'],a:0,e:'الـ Hash Map بيوصل للقيمة في وقت ثابت تقريباً.'}
+];
+function renderCh(){$('#chBox').innerHTML='';chs.forEach(function(c,n){var d=document.createElement('div');d.className='card';d.innerHTML='<span class="badge">+20 XP</span><h4 style="margin:6px 0">'+c.t+'</h4><pre>'+c.c.replace(/</g,'&lt;')+'</pre><div></div><div class="fb">'+(done[n]?'✔ أنجزت التحدي':'')+'</div>';
+c.o.forEach(function(t,i){var o=document.createElement('button');o.className='opt';o.style.direction=i<3?'ltr':'rtl';o.style.textAlign='left';o.textContent=t;o.onclick=function(){if(done[n])return;done[n]=1;var all=d.querySelectorAll('.opt');all.forEach(function(x,j){x.disabled=true;if(j===c.a)x.classList.add('ok')});if(i===c.a){xp+=20;d.querySelector('.fb').textContent='✅ صح! '+c.e}else{o.classList.add('no');d.querySelector('.fb').textContent='❌ مش دقيق. '+c.e}stats()};d.children[3].appendChild(o)});$('#chBox').appendChild(d)})}
+$('#theme').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme:dark)').matches);r.setAttribute('data-theme',d?'light':'dark')};
+var labs=[{q:'اكتب دالة JavaScript اسمها isPalindrome(s) ترجع true لو النص متماثل (تجاهل المسافات والحروف الكبيرة).',st:'function isPalindrome(s){\n  // اكتب كودك هنا\n}'},{q:'اكتب دالة sumEven(arr) ترجع مجموع الأرقام الزوجية في المصفوفة.',st:'function sumEven(arr){\n  \n}'},{q:'اكتب دالة countWords(text) ترجع عدد الكلمات في النص.',st:'function countWords(text){\n  \n}'}],li=0,labDone={};
+function renderLab(){$('#labQ').textContent=labs[li].q;$('#labCode').value=labs[li].st;$('#labFb').textContent=labDone[li]?'✔ حليت التحدي ده قبل كده':''}
+$('#labNext').onclick=function(){li=(li+1)%labs.length;renderLab()};
+var labT=[{fn:'isPalindrome',t:[['A man a plan a canal Panama',true],['hello',false],['',true],['Madam',true]]},{fn:'sumEven',t:[[[1,2,3,4],6],[[],0],[[1,3],0],[[-2,2],0]]},{fn:'countWords',t:[['hello world',2],['',0],['  a  b ',2],['one',1]]}];
+$('#labRun').onclick=function(){var fb=$('#labFb'),T=labT[li],ok=0,msg='';try{var f=new Function($('#labCode').value+'\nreturn '+T.fn+';')();T.t.forEach(function(c){try{var r=f(c[0]);if(JSON.stringify(r)===JSON.stringify(c[1]))ok++;else if(!msg)msg='لما المدخل '+JSON.stringify(c[0])+' رجّعت '+JSON.stringify(r)+' والمتوقع '+JSON.stringify(c[1])}catch(e){if(!msg)msg='خطأ وقت التشغيل: '+e.message}})}catch(e){msg='خطأ في الكود: '+e.message}
+if(ok===T.t.length){fb.textContent='✅ نجحت في كل الاختبارات ('+ok+'/'+ok+')';if(!labDone[li]){labDone[li]=1;xp+=30;stats()}}else fb.textContent='❌ نجح '+ok+' من '+T.t.length+'. '+msg};
+var SB=supabase.createClient('https://qrfpgvzdjvukceofllyt.supabase.co','sb_publishable_Nu6ZXDRThk92Adlpb_dyQg_C2h50qWg'),user=null,loaded=false,saveT=null;
+function setSync(t){$('#sync').textContent=t}
+function rerender(){renderTabs();renderPath();renderCh();renderLab();stats()}
+function save(){if(!user||!loaded)return;clearTimeout(saveT);saveT=setTimeout(async function(){var r=await SB.from('progress').upsert({user_id:user.id,xp:xp,checklist:chk,challenges:done,lab:labDone,quiz_score:quizScore,updated_at:new Date().toISOString()});setSync(r.error?'⚠️ تعذر الحفظ':'✔ تم الحفظ')},700)}
+async function load(){loaded=false;setSync('جاري التحميل...');var r=await SB.from('progress').select('*').eq('user_id',user.id).maybeSingle();if(r.error){setSync('⚠️ تعذر تحميل بياناتك');return}var v=r.data;if(v){xp=v.xp||0;chk=v.checklist||{};done=v.challenges||{};labDone=v.lab||{};quizScore=v.quiz_score==null?null:v.quiz_score}loaded=true;setSync('✔ متزامن');rerender()}
+async function authGo(up){var e=$('#em').value.trim(),p=$('#pw').value,m=$('#am');if(!e||p.length<6){m.textContent='اكتب إيميل صحيح وباسورد 6 حروف على الأقل';return}m.textContent='...';var r=up?await SB.auth.signUp({email:e,password:p}):await SB.auth.signInWithPassword({email:e,password:p});if(r.error){m.textContent=r.error.message;return}m.textContent=(up&&!r.data.session)?'اتبعتلك إيميل تأكيد. افتحه وبعدين سجّل دخول.':''}
+$('#bin').onclick=function(){authGo(false)};$('#bup').onclick=function(){authGo(true)};$('#out').onclick=function(){SB.auth.signOut()};
+SB.auth.onAuthStateChange(function(ev,ss){user=ss?ss.user:null;$('#auth').style.display=user?'none':'flex';if(window.bgStart){user?bgStop():bgStart()}$('#out').style.display=user?'':'none';if(user){setTimeout(load,0)}else{loaded=false;xp=0;chk={};done={};labDone={};quizScore=null;setSync('');rerender()}});
+renderTabs();renderPath();renderCost();renderRes();renderQ();renderCh();renderLab();
+(function(){var els=document.querySelectorAll('section');if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});els.forEach(function(el){el.classList.add('rv');io.observe(el)})})();
+(function(){var cv=$('#bg'),cx=cv.getContext('2d'),W=0,H=0,P=[],mx=-999,my=-999,pulse=0,rings=[],run=false,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function size(){var d=Math.min(window.devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);var n=Math.min(90,Math.round(W*H/15000));P=[];for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.8,vy:(Math.random()-.5)*.8,r:1+Math.random()*1.8,h:Math.random()<.5?188:262})}
+function frame(){if(!run)return;cx.clearRect(0,0,W,H);var b=1+pulse*2.2,i,j,p,q,dx,dy,d;
+for(i=0;i<P.length;i++){p=P[i];dx=mx-p.x;dy=my-p.y;d=dx*dx+dy*dy;if(d<30000){p.vx+=dx*.00005*b;p.vy+=dy*.00005*b}
+var sp=Math.sqrt(p.vx*p.vx+p.vy*p.vy);if(sp>1.1){p.vx*=1.1/sp;p.vy*=1.1/sp}else if(sp<.25){p.vx*=1.05;p.vy*=1.05}
+if(!rm){p.x+=p.vx*b*.6;p.y+=p.vy*b*.6}if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0}
+for(i=0;i<P.length;i++){p=P[i];for(j=i+1;j<P.length;j++){q=P[j];dx=p.x-q.x;dy=p.y-q.y;d=Math.sqrt(dx*dx+dy*dy);if(d<125){cx.strokeStyle='hsla('+p.h+',90%,65%,'+((1-d/125)*(.28+pulse*.4))+')';cx.lineWidth=1;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}
+dx=mx-p.x;dy=my-p.y;d=Math.sqrt(dx*dx+dy*dy);if(d<170){cx.strokeStyle='hsla(160,85%,62%,'+(1-d/170)*.6+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(mx,my);cx.stroke()}
+cx.fillStyle='hsla('+p.h+',90%,68%,.9)';cx.shadowColor='hsl('+p.h+',90%,60%)';cx.shadowBlur=8+pulse*10;cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();cx.shadowBlur=0}
+for(i=rings.length-1;i>=0;i--){var r=rings[i];r.r+=4;r.a-=.012;if(r.a<=0){rings.splice(i,1);continue}cx.strokeStyle='rgba(34,211,238,'+r.a+')';cx.lineWidth=2;cx.beginPath();cx.arc(r.x,r.y,r.r,0,6.283);cx.stroke()}
+pulse*=.93;if(!rm)requestAnimationFrame(frame)}
+function ring(){var c=cv.getBoundingClientRect(),bx=document.querySelector('.box').getBoundingClientRect();rings.push({x:bx.left+bx.width/2-c.left,y:bx.top+bx.height/2-c.top,r:30,a:.5})}
+window.bgStart=function(){if(run)return;run=true;size();frame()};window.bgStop=function(){run=false};
+window.addEventListener('resize',function(){if(run)size()});
+window.addEventListener('pointermove',function(e){var c=cv.getBoundingClientRect();mx=e.clientX-c.left;my=e.clientY-c.top});
+document.addEventListener('pointerleave',function(){mx=my=-999});
+['#em','#pw'].forEach(function(id){$(id).addEventListener('input',function(){pulse=1;if(!rm)ring();if(id==='#em'){var n=$('#em').value.split('@')[0].slice(0,20);$('#hi').textContent=n?'أهلاً يا '+n+' 👋 كمّل بياناتك':'سجّل دخولك عشان تتحفظ نقاطك وتقدمك.'}})});
+window.bgStart()})();
+</script>
+</body>
+</html>
